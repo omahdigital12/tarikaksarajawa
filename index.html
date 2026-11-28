@@ -505,6 +505,7 @@
     }
 
     /* ================= KHUSUS LAYAR HP / TABLET PENDEK  ================= */
+    /* ================= KHUSUS LAYAR HP / TABLET PENDEK (TIDAK MENGUBAH TV IFP) ================= */
     @media (max-height: 550px) and (orientation: landscape) {
       * {
         box-sizing: border-box;
@@ -512,8 +513,11 @@
 
       body {
         min-height: 100dvh;
-        padding: 4px;
-        align-items: stretch;
+        height: 100dvh;
+        padding: 6px 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center; /* Memastikan semua halaman (termasuk #gameArea) berada persis di tengah vertikal */
         overflow: hidden;
       }
 
@@ -570,16 +574,14 @@
 
       #gameArea {
         width: 100%;
-        height: calc(100dvh - 8px);
-        padding: 6px 10px;
-        border-radius: 10px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
+        max-height: calc(100dvh - 12px);
+        margin: auto; /* Menjaga posisi tetap di tengah vertikal */
+        padding: 8px 12px;
+        border-radius: 12px;
       }
 
       .arena-header {
-        margin-bottom: 4px;
+        margin-bottom: 6px;
       }
 
       .arena-title {
@@ -587,8 +589,8 @@
       }
 
       .btn-menu {
-        top: 6px;
-        right: 6px;
+        top: 8px;
+        right: 8px;
         width: 34px;
         height: 34px;
         font-size: 15px;
@@ -597,20 +599,15 @@
 
       .arena {
         gap: 8px;
-        flex: 1;
-        min-height: 0;
         width: 100%;
+        align-items: center;
       }
 
       .panel {
         flex: 1 1 32%;
         width: auto;
         min-width: 0;
-        height: 100%;
-        padding: 5px;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
+        padding: 6px;
       }
 
       .panel-header {
@@ -622,7 +619,7 @@
       .jawaban {
         width: 100%;
         height: 28px;
-        margin: 4px 0;
+        margin: 5px 0;
         font-size: 14px;
       }
 
@@ -672,7 +669,7 @@
       }
 
       .instruksi {
-        margin: 4px 0 0 0;
+        margin: 6px 0 0 0;
         font-size: 12px;
       }
 
@@ -680,7 +677,6 @@
         display: none;
       }
     }
-
   </style>
 </head>
 
