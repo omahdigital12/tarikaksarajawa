@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "tarik-tambang-v2.2";
+const CACHE_NAME = "tarik-tambang-v2.3";
 
 const FILES_TO_CACHE = [
   "./",
